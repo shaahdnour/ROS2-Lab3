@@ -1,0 +1,18 @@
+# Goal
+geometry_msgs/Pose pick_pose
+geometry_msgs/Pose drop_pose
+
+---
+# Result
+bool success
+
+---
+# Feedback
+int32 distance
+int8 status
+
+# Status definitions:
+# 0 = Moving to object
+# 1 = Gripping object
+# 2 = Moving object
+# 3 = Dropping object
